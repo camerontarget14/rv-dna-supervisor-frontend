@@ -1,5 +1,11 @@
 > This is a spike to test building on DNA's backend. 
 
+<img width="1133" height="679" alt="Screenshot 2026-12-30 at 11 04 48 AM" src="https://github.com/user-attachments/assets/bb13d778-f01f-4a99-ad89-e0d3ac635f99" />
+<img width="1385" height="824" alt="Screenshot 2026-12-30 at 10 44 31 AM" src="https://github.com/user-attachments/assets/d85a0c47-5a6b-40a8-858b-80425bb10266" />
+<img width="867" height="492" alt="Screenshot 2026-12-30 at 10 59 04 AM" src="https://github.com/user-attachments/assets/e170cef5-b362-44e7-8ceb-9006b6c188f2" />
+<img width="1067" height="833" alt="Screenshot 2026-12-30 at 10 49 37 AM" src="https://github.com/user-attachments/assets/745283d6-bfc3-4ffd-9a97-c101666f0f4a" />
+<img width="1367" height="842" alt="Screenshot 2026-12-30 at 10 42 22 AM" src="https://github.com/user-attachments/assets/2716f19d-4049-4361-b702-ecc8304c8081" />
+
 # rv-dna-supervisor-frontend
 
 An RV package that is a front end to
