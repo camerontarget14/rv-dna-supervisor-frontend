@@ -1,0 +1,18 @@
+package: DNA Supervisor
+author: Cameron Target
+version: 0.1
+requires: ''
+rv: 2024.0.0
+openrv: 2.0.0
+optional: true
+
+modes:
+  - file: dna_sup_mode
+    load: immediate
+
+description: |
+  <p>A front end to DNA (Dailies Notes Assistant) inside RV, for supervisors
+  reviewing versions opened from production tracking.</p>
+  <p>Adds a <b>DNA</b> menu. Set the DNA backend URL from
+  <b>DNA &gt; Set DNA Backend URL...</b>, then choose <b>DNA &gt; Sign In...</b>. DNA reviews
+  into the playlist open in RV from production tracking.</p>
